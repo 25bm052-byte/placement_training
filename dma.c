@@ -1,13 +1,15 @@
-#include<stdio.h>
-#include<stdlib.h>
-int main(){
+#include <stdio.h>
+#include <stdlib.h>
+int main()
+{
     int *ptr;
-    ptr=malloc(sizeof(int));
-    if(ptr==NULL){
+    ptr = malloc(sizeof(int));
+    if (ptr == NULL)
+    {
         printf("memory not allocated");
         return 0;
     }
-    *ptr=100;
-    printf("%d",*ptr);
+    *ptr = 100;
+    printf("%d", *ptr);
     free(ptr);
 }
